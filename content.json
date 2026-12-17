@@ -1,0 +1,251 @@
+{
+ "siteUrl": "",
+ "name": "Julian Chua",
+ "tagline": "My first love had eighty-eight keys.",
+ "email": "julian.chua.music@gmail.com",
+ "hero": {
+  "greeting": "Songwriter",
+  "headline": "My first love had eighty-eight keys.",
+  "text": "We lost touch for a while. I travelled, built businesses and lived a bit. Then I sat back down at the piano. These days I write songs for voices other than mine.",
+  "image": "photo-portrait.webp"
+ },
+ "socials": {
+  "youtube": "https://www.youtube.com/@judefy",
+  "soundcloud": "https://soundcloud.com/judefymusic",
+  "soundcloud2": "https://soundcloud.com/julian-chua-music",
+  "spotify": "",
+  "instagram": "https://www.instagram.com/judefy.music",
+  "tiktok": "https://www.tiktok.com/@judefy.music",
+  "facebook": "https://www.facebook.com/judefy.music",
+  "bluesky": "https://bsky.app/profile/judefy.bsky.social",
+  "substack": "https://substack.com/@judefymusic",
+  "linkedin": "https://www.linkedin.com/company/judefymusic/"
+ },
+ "youtube": {
+  "channel": "UCX75L5MGzltcWLnyAdg-RRQ",
+  "showLatest": false,
+  "hiddenIds": ""
+ },
+ "spotifyEmbeds": [],
+ "genres": [
+  "Country",
+  "Pop",
+  "Rock",
+  "Alternative",
+  "R&B"
+ ],
+ "moods": [
+  "Emotional",
+  "Uplifting",
+  "Melancholic",
+  "Romantic",
+  "Energetic",
+  "Reflective",
+  "Anthemic"
+ ],
+ "styles": [
+  "Piano ballad",
+  "Acoustic",
+  "Pop-rock",
+  "Country-pop",
+  "Soulful",
+  "Contemporary pop"
+ ],
+ "songs": [],
+ "philosophy": [
+  {
+   "title": "Feel it first",
+   "text": "I'd rather have a line that's true than one that's perfect."
+  },
+  {
+   "title": "Something to hum",
+   "text": "If it's still in your head while you're making tea, we're onto something."
+  },
+  {
+   "title": "Real-life stories",
+   "text": "I like songs where you think, hang on, that's me."
+  },
+  {
+   "title": "Leave room for the singer",
+   "text": "A song really comes alive when someone else makes it their own."
+  }
+ ],
+ "about": {
+  "headline": "My first love never really left.",
+  "preview": "At fifteen I wrote a song for my church and discovered that something could exist because I'd made it. Years of travel and building businesses followed. They were good years, but something was missing. You can probably guess what.",
+  "portrait": "photo-garden.webp",
+  "story": [
+   {
+    "heading": "Ten years old, and a piano",
+    "text": "I was ten when I started learning to play. I wasn't thinking about a career, or an audience, or whether I was any good. There was just this instrument that answered back whenever I touched it.\n\nMusic became a real part of my life very early on. Long before I had words for most things, I had keys for them.",
+    "image": "photo-bench.webp",
+    "caption": "Still happiest on a piano bench."
+   },
+   {
+    "heading": "Fifteen: the first song that was mine",
+    "text": "At fifteen I composed my first Christian song, for my church.\n\nUntil then I had been learning and performing other people's music. This was different. There was nothing to copy and no right answer on the page. I had to reach for what I actually felt and trust it. When it was done, something existed that hadn't existed before.\n\nThat was the moment playing turned into writing.",
+    "image": "photo-writing.webp",
+    "caption": "Pencil, paper, piano. It still starts this way."
+   },
+   {
+    "heading": "The long way round",
+    "text": "Then I grew up, and life took me in different directions. I travelled. I explored. I tried things, learned things, and eventually became an entrepreneur.\n\nI don't regret any of it. It gave me places, people and a lot of living, which turns out to be useful when you want to write songs people recognise.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "heading": "Something was missing",
+    "text": "From the outside, I had plenty to be getting on with. Inside, there was a quiet gap that new projects never quite filled.\n\nIt took me a while to name it. The creative spark from those early years hadn't gone anywhere. I had simply stopped sitting down with it.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "heading": "Full circle",
+    "text": "Songwriting was still my first love.\n\nComing back didn't feel like taking up a new hobby. It felt like walking into a room I knew, finding the piano exactly where I'd left it, and realising the boy who wrote that first song had been waiting all along.",
+    "image": "photo-smile.webp",
+    "caption": "Home again."
+   },
+   {
+    "heading": "What I'm writing now",
+    "text": "Today I'm focused on writing original songs for mainstream artists, across country, pop, rock, alternative and R&B.\n\nDifferent genres, same aim: a melody that stays with you and a lyric that feels true. I'd love to work with recording artists, established songwriters and producers in the UK and US, and to hear these songs in the voices they were meant for.",
+    "image": "photo-playing.webp",
+    "caption": ""
+   }
+  ],
+  "timeline": [
+   {
+    "when": "10",
+    "title": "The first lesson",
+    "text": "Piano arrives, and stays."
+   },
+   {
+    "when": "15",
+    "title": "The first song",
+    "text": "Written for my church."
+   },
+   {
+    "when": "Then",
+    "title": "The long way round",
+    "text": "Travel and entrepreneurship."
+   },
+   {
+    "when": "Now",
+    "title": "Full circle",
+    "text": "Writing songs for artists."
+   }
+  ],
+  "closing": "If you've read this far, we'd probably get on.",
+  "photos": [
+   {
+    "file": "photo-street.webp",
+    "alt": "A quiet cobbled street under a blue sky"
+   },
+   {
+    "file": "photo-garden.webp",
+    "alt": "A small white cottage surrounded by plants"
+   },
+   {
+    "file": "photo-flowers.webp",
+    "alt": "A bright bed of flowers in a town square"
+   }
+  ],
+  "intro": "This is the story of a boy who loved the piano, a man who got busy, and the day the two of them met up again."
+ },
+ "seo": {
+  "home": {
+   "title": "Julian Chua | Songwriter for Pop, Country, Rock & R&B Artists",
+   "description": "My first love had eighty-eight keys. Julian Chua is a songwriter writing original country, pop, rock, alternative and R&B songs for artists in the UK and US."
+  },
+  "music": {
+   "title": "Music | Original songs by songwriter Julian Chua",
+   "description": "Listen to original songs and sketches by Julian Chua on YouTube and SoundCloud, and search by genre, mood and style."
+  },
+  "story": {
+   "title": "My story | Julian Chua, songwriter",
+   "description": "Piano at ten, a first church song at fifteen, travel and entrepreneurship, then full circle back to songwriting."
+  },
+  "collab": {
+   "title": "Collab | Co-write with songwriter Julian Chua",
+   "description": "Singers, co-writers, producers and publishers: start a songwriting collaboration with Julian Chua."
+  },
+  "news": {
+   "title": "News | Notes from Julian Chua, songwriter",
+   "description": "The latest articles from Julian Chua on Substack, plus recent clips and posts."
+  },
+  "contact": {
+   "title": "Contact | Julian Chua, songwriter",
+   "description": "Send songwriter Julian Chua a message about a song, a co-write or simply to say hello."
+  },
+  "way-back": {
+   "title": "The way back | Julian Chua, songwriter",
+   "description": "Travel, entrepreneurship and a quiet realisation: how Julian Chua found his way back to the piano and to songwriting."
+  },
+  "elsewhere": {
+   "title": "Clips and socials | Julian Chua, songwriter",
+   "description": "Recent clips, photos and posts from songwriter Julian Chua on TikTok, Instagram, Facebook and Bluesky."
+  }
+ },
+ "analyticsId": "",
+ "searchConsole": "",
+ "turnstileSiteKey": "",
+ "credits": [],
+ "welcome": {
+  "title": "Hello. Come on in.",
+  "text": "I'm Julian. I started on the piano at ten, wrote my first song at fifteen, and then life carried me somewhere else for a long while. This is where I share the songs, the story behind them, and an open invitation to make something together."
+ },
+ "images": {
+  "story": "photo-writing.webp",
+  "songs": "photo-playing.webp",
+  "collaborate": "photo-pianos.webp",
+  "contact": "photo-bench.webp",
+  "avatar": "photo-avatar.webp",
+  "about": "photo-smile.webp"
+ },
+ "clips": [
+  {
+   "file": "clip-garden.mp4",
+   "poster": "photo-garden-still.webp",
+   "caption": "Slow afternoons"
+  },
+  {
+   "file": "clip-river.mp4",
+   "poster": "photo-river-still.webp",
+   "caption": "Long walks, new melodies"
+  }
+ ],
+ "footerBio": "I'm Julian, a songwriter. Piano at ten, first song at fifteen, a long detour, and now back where I started: writing country, pop, rock, alternative and R&B.",
+ "quotes": [
+  {
+   "text": "If I knew where the good songs came from, I’d go there more often.",
+   "who": "Leonard Cohen",
+   "role": "Songwriter and poet",
+   "where": "Interview with Paul Zollo, 1992, published in Songwriters on Songwriting",
+   "source": "The Marginalian",
+   "url": "https://www.themarginalian.org/2014/07/15/leonard-cohen-paul-zollo-creativity/"
+  },
+  {
+   "text": "… it has to come from the heart.",
+   "who": "Dolly Parton",
+   "role": "Songwriter",
+   "where": "NPR, Fresh Air interview with Terry Gross",
+   "source": "NPR transcript",
+   "url": "https://www.npr.org/transcripts/129611133"
+  },
+  {
+   "text": "The reason why I keep doing it is because it’s like a message in a bottle.",
+   "who": "Taylor Swift",
+   "role": "Songwriter",
+   "where": "NPR interview with Guy Raz, 2 November 2012",
+   "source": "WABE (NPR)",
+   "url": "https://www.wabe.org/taylor-swift-my-confidence-is-easy-to-shake/"
+  },
+  {
+   "text": "Songs are unlike literature. They’re meant to be sung, not read.",
+   "who": "Bob Dylan",
+   "role": "Songwriter, Nobel Prize in Literature 2016",
+   "where": "Nobel lecture, 2017",
+   "source": "NPR Music",
+   "url": "https://www.npr.org/sections/therecord/2017/06/05/531593030/watch-bob-dylan-explains-his-roots-as-only-he-can-with-nobel-lecture"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Website admin | Julian Chua</title><link rel="icon" href="/favicon.png">
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#ffffff;color:#111111}
+header{position:sticky;top:0;background:#111111;color:#fff;padding:.7rem 1rem;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;z-index:5}header b{margin-right:auto}
+main{max-width:860px;margin:1.5rem auto;padding:0 1rem 4rem}
+input,textarea,select{width:100%;box-sizing:border-box;padding:.6rem;border:1px solid #d8c4a6;border-radius:8px;font:inherit;background:#fff}textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:.4rem}
+label{display:block;font-weight:600;margin:.8rem 0}small{display:block;font-weight:400;color:#6e5f57}
+button{padding:.55rem 1rem;border:0;border-radius:8px;background:#111111;color:#fff;font:600 .95rem system-ui;cursor:pointer}button.sec{background:#e9e7e0;color:#111111}button.del{background:#b31b1b}button:disabled{opacity:.5}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}nav button{background:#e9e7e0;color:#111111}nav button.on{background:#111111;color:#fff}
+details,.box{background:#fff;border:1px solid #dedbd2;border-radius:12px;padding:.8rem 1rem;margin:.7rem 0}summary{cursor:pointer;font-weight:700}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}.checks label{display:inline-block;margin:.2rem 1rem .2rem 0;font-weight:400}img.pv{max-width:160px;border-radius:8px;display:block;margin:.4rem 0}
+#msg{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:#111111;color:#fff;padding:.8rem 1.2rem;border-radius:10px;max-width:90%}#msg:empty{display:none}
+</style></head><body>
+<header><b>Website admin</b><span id="dirty"></span><button id="publish" hidden>Publish changes</button><button id="logout" class="sec" hidden>Sign out</button></header>
+<main id="app"></main><div id="msg" role="status"></div><script src="/admin.js"></script></body></html>

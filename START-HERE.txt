@@ -1,0 +1,11 @@
+UPLOAD STEPS (nothing else to do)
+
+1. Unzip this file.
+2. On GitHub, open your repository, click "Add file" > "Upload files".
+3. Open the unzipped folder, press Ctrl+A (Cmd+A on Mac) to select EVERYTHING INSIDE it,
+   and drag it all into the GitHub page. (Drag the contents, not the folder itself.)
+4. Click "Commit changes". Cloudflare then builds and publishes the site by itself.
+
+The Cloudflare project is already set up in wrangler.jsonc (name: music1).
+The finished website (the "dist" folder) is already included, so no build setup is needed.
+Full details (contact form, admin page) are in README.md.
